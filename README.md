@@ -10,11 +10,16 @@ Developed by **Team Potential.exe** for **Make for Mysore**.
 3. The reader is designed to incubate the card at about 37 °C and image the zones under white light and UV. The blank accounts for the sample's background colour. The control checks whether the test worked.
 4. The firmware evaluates the selected zones against calibrated values, displays a screening result and can queue a record for later upload to the verification API.
 
-## Demo and firmware
+## Open the interactive 3D demo
+
+1. Open [NutriGuard_3D_Viewer.html](NutriGuard_3D_Viewer.html). GitHub shows the HTML source on this page.
+2. In the file toolbar, click **Download raw file** (the down-arrow icon near **Raw**).
+3. Open the downloaded `NutriGuard_3D_Viewer.html` file in Chrome or Edge. Drag to rotate the model and scroll to zoom. The viewer runs offline.
+
+## Firmware
 
 | Item | What to open |
 | --- | --- |
-| Interactive 3D simulation | Download [NutriGuard_3D_Viewer.html](NutriGuard_3D_Viewer.html) and open it locally in Chrome or Edge. The viewer runs offline. |
 | Firmware setup and wiring | Read the [firmware guide](docs/firmware.md). |
 | Firmware source | Browse [nutriguard_firmware/](nutriguard_firmware/) and [platformio.ini](platformio.ini). |
 | Verification service | Browse [api/server.py](api/server.py). |
