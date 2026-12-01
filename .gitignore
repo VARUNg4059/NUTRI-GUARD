@@ -1,0 +1,4 @@
+.pio/
+nutriguard_firmware/secrets.h
+__pycache__/
+*.sqlite*

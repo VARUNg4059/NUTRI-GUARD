@@ -1,0 +1,13 @@
+name: Firmware and verification API
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install platformio==6.2.0
+      - run: pio run -e nutriguard_s3
+      - run: python -m unittest discover -s tests
+      - run: g++ -std=c++11 tests/assay.cpp -o /tmp/assay && /tmp/assay
